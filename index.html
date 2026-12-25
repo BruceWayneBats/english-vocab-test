@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17150f" media="(prefers-color-scheme: dark)">
+<title>Английский: 212 слов одним тестом</title>
+<meta name="description" content="Тренажёр английских слов: 212 слов из двух учебников, один большой тест с перемешанными вариантами и разбором ошибок.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='3' width='22' height='26' rx='3' fill='%23fffdf8' stroke='%231c1a17' stroke-width='2'/%3E%3Cpath d='M5 11h22' stroke='%23a3402a' stroke-width='2'/%3E%3Cpath d='M9 17h14M9 22h10' stroke='%235d564b' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <span class="brand">Английский · <b id="brandN">212</b> слов</span>
+    <nav class="tabs" aria-label="Разделы сайта">
+      <button type="button" class="tab is-active" data-nav="test">Тест</button>
+      <button type="button" class="tab" data-nav="dict">Словарь</button>
+    </nav>
+  </div>
+  <div class="ribbon" id="ribbon" hidden>
+    <div class="wrap ribbon-in">
+      <span class="ribbon-no"><b id="rbNo">1</b><span>/ <span id="rbTotal">1</span></span></span>
+      <div class="bar" role="progressbar" aria-label="Прогресс"><i id="rbBar"></i></div>
+      <span class="ribbon-score"><span class="ok">✓ <b id="rbOk">0</b></span><span class="bad">✗ <b id="rbBad">0</b></span></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section id="viewTest" aria-label="Тест"></section>
+  <section id="viewDict" aria-label="Словарь" hidden></section>
+</main>
+
+<footer class="wrap foot">
+  <p>Слова взяты из книг: Полякова Т. Ю. «Английский язык для инженеров» (2007) и «Методическое пособие 9–11». Прогресс и ошибки хранятся только в этом браузере.</p>
+</footer>
+
+<noscript><p class="wrap">Для теста нужен JavaScript.</p></noscript>
+
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
